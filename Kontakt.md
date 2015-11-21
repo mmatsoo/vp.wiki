@@ -1,0 +1,3 @@
+SAPi liides
+
+Kontaktide sisutüüp
