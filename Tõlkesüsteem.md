@@ -1,0 +1,1 @@
+Esimene koht tõlgete parandamiseks: admin/config/regional/translate/translate
