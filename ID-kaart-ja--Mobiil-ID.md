@@ -1,8 +1,16 @@
-## Seadistamine
+## Seadistamine Drupalis
 
 - DigiDoc (_admin/config/services/digidoc_)
-- Süsteemil on vaja, et soovitud kasutaja isikukood oleks salvestatud (nt user/5/edit/digidoc)
+  - _URL FOR DIGIDOC SERVICE SERVER_ (nt https://digidocservice.sk.ee/?wsdl)
+  - _SERVICE NAME_ = Antud teenuse nimi (nt _Riigikantselei_)
+- Soovitud kasutaja isikukood peab Drupalis salvestatud olema (nt user/5/edit/digidoc)
 
 ## Seadistamine serveris
 - SSL tugi serveris
 - Ilmselt serveri admin peab kontrollima, et server saab x-tee teenusega suhelda
+- ID-kaardi kood otsib kas serveri header'ites on 1 järgmistest muutujatest
+```php
+if ($_SERVER['SSL_CLIENT_S_DN_CN']
+        || $_SERVER['REDIRECT_SSL_CLIENT_S_DN_CN']
+        || $_SERVER['HTTP_SSL_CLIENT_S_DN_CN']) {
+```
