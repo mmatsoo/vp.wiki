@@ -1,6 +1,7 @@
 # Eelinfo saatmine Drupalist
 
 ## Üldmõisted
+- Kood ootab, et on olemas `$_SERVER['HTTP_REFERER']` muutuja (sellest lähtudes teab süsteem kuvada _node/add/news_ lehekülg õiges templiidis
 - Eelinfo sisu üksikud tükid peavad enne Drupalis eksisteerima (_node/add/weekly-schedule-day_)
 - Eelinfo uudiskirja kategooria olemasolu (_admin/config/services/simplenews_)
 - Listile registreeritud e-postide olemasolu - muidu uudiskiri saadetakse tühjusele (_admin/people/simplenews_)
