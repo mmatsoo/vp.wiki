@@ -31,7 +31,12 @@
 
 <img width="408" alt="screen shot 2015-12-06 at 09 21 58" src="https://cloud.githubusercontent.com/assets/6803156/11612244/e7e698c0-9bfa-11e5-8203-7c92d7ccdb72.png">
 
+### Kuvandi seadistamine
 
-__NB!__ Kui protsess kohe tööle ei hakka, salvesta uuesti lehel (_admin/config/services/simplenews/settings/scs_)
+_admin/structure/types/manage/weekly-schedule-day/display/scs)
+
+<img width="1042" alt="screen shot 2015-12-06 at 12 16 59" src="https://cloud.githubusercontent.com/assets/6803156/11612867/8fa79ed4-9c13-11e5-8e0b-94c6ea6d4b2a.png">
+
+### NB! Kui protsess kohe tööle ei hakka, salvesta uuesti lehel (_admin/config/services/simplenews/settings/scs_)
 
 <img width="337" alt="screen shot 2015-12-06 at 10 29 16" src="https://cloud.githubusercontent.com/assets/6803156/11612646/34a06dd4-9c0b-11e5-9414-d7d0b40a4289.png">
