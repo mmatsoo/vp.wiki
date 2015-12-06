@@ -5,6 +5,7 @@
 - Eelinfo sisu üksikud tükid peavad enne Drupalis eksisteerima (_node/add/weekly-schedule-day_)
 - Eelinfo uudiskirja kategooria olemasolu (_admin/config/services/simplenews_)
 - Listile registreeritud e-postide olemasolu - muidu uudiskiri saadetakse tühjusele (_admin/people/simplenews_)
+- Kuvand seadistatav (_admin/structure/types/manage/weekly-schedule-day/display/scs_)
 
 1 "Newsletter creation" _admin/content/newsletter-creation_
 
