@@ -1,4 +1,7 @@
 ## SAP liides
+
+__NB! Mõned asutused on SAPi liidest välja lülitanud leides, et kontaktide käsitsi toimetamine Drupalis on lihtsam kui SAPi ootamatuid vigureid silmaga jälgida. Ehk pärast seda, kui esmane import SAPist on tehtud, siis lülitatakse importerid välja ning edasi toimetatakse käsitsi.__
+
 - käib läbi teie asutuse x-tee turvaserveri
 - Drupali Feeds moodul saadab päring ning SAP vastab (kord tunnis? kord päevas? teie saate seadistada _admin/structure/feeds/contacts/settings_)
 - Tegemist on mitme eri Feed'iga (_admin/structure/feeds_)
@@ -13,6 +16,8 @@
   - `<COMPANYCODE>[SNNN]</COMPANYCODE>` (teie asutuse SAPi Company Code)
   - `<DATE_FROM xsi:type="xsd:string">!yesterday</DATE_FROM>` (saab ka olla käsitsi YYYY-PP-KK nt 2015-12-31)
   - `<DATE_TO xsi:type="xsd:string">!today</DATE_TO>` (saab ka olla käsitsi YYYY-PP-KK nt 2015-12-31)
+
+_Põhimõtteliselt kõik need Feed'id töötavad koos, et isikute ning osakondade uuendusi iga päev Drupalisse tuua. Üks häda on selles, et kui liides katkestub ning mõni päev jääb uuendus vahele, siis automaatika ei jõua vahepealseid muudatusi tagant järgi uuendada. Ehk, kui liides kaks päeva tagasi oli katki ning kaks päeva tagasi toimusid mingid uuendused, siis need enam ei kukku tavapärasesse `!yesterday` -> `!today` ajavahemiku ning jäävad Drupalis uuendamata._
 
 ## Kontakti sisutüüp
 - Enamik sisutüübi väljadest uuendatakse SAPi andmetega
