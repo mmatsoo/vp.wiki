@@ -7,10 +7,12 @@
   - Contacts - Absentees (kes puhkab, kes lähetuses)
   - Contacts - Leavers (kes on ära läinud)
 - Drupal võtab SAPist vastuse ning vastavalt uuendab kontaktid
-- Peamine Feed on Contacts X-tee (_admin/structure/feeds/contacts/settings/FeedsSOAPFetcher_),milles `SOAP` päringus on vaja kolme asja seadistada:
-  - `SOAP SERVER ENDPOINT URL` väli
-  - `<ns4:asutus xsi:type="xsd:string">[NNNNNNNN]</ns4:asutus>`
-  - `<COMPANYCODE>[SNNN]</COMPANYCODE>`
+- Erilist tähelepanu tuleb Feed'ide seadistamises pöörata:
+  - `SOAP SERVER ENDPOINT URL` väli (ehk teie x-tee turvaserveri URL)
+  - `<ns4:asutus xsi:type="xsd:string">[NNNNNNNN]</ns4:asutus>` (teie asutuse SAP kood)
+  - `<COMPANYCODE>[SNNN]</COMPANYCODE>` (teie asutuse SAPi Company Code)
+  - `<DATE_FROM xsi:type="xsd:string">!yesterday</DATE_FROM>` (saab ka olla käsitsi YYYY-PP-KK nt 2015-12-31)
+  - `<DATE_TO xsi:type="xsd:string">!today</DATE_TO>` (saab ka olla käsitsi YYYY-PP-KK nt 2015-12-31)
 
 ## Kontakti sisutüüp
 - Enamik sisutüübi väljadest uuendatakse SAPi andmetega
