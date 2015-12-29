@@ -1,7 +1,16 @@
 ## SAP liides
 - käib läbi teie asutuse x-tee turvaserveri
-- Drupali feeds moodul saadab päring ning SAP vastab (kord tunnis? kord päevas? teie saate seadistada _admin/structure/feeds/contacts/settings_)
+- Drupali Feeds moodul saadab päring ning SAP vastab (kord tunnis? kord päevas? teie saate seadistada _admin/structure/feeds/contacts/settings_)
+- Tegemist on mitme eri Feed'iga (_admin/structure/feeds_)
+  - Contacts X-tee (kontaktide andmed: nimi, telefon jne)
+  - Contacts X-tee - Departments (osakondade info, pluss seos kontakti ning osakonna vahel)
+  - Contacts - Absentees (kes puhkab, kes lähetuses)
+  - Contacts - Leavers (kes on ära läinud)
 - Drupal võtab SAPist vastuse ning vastavalt uuendab kontaktid
+- Peamine Feed on Contacts X-tee (_admin/structure/feeds/contacts/settings/FeedsSOAPFetcher_),milles `SOAP` päringus on vaja kolme asja seadistada:
+  - `SOAP SERVER ENDPOINT URL` väli
+  - `<ns4:asutus xsi:type="xsd:string">[NNNNNNNN]</ns4:asutus>`
+  - `<COMPANYCODE>[SNNN]</COMPANYCODE>`
 
 ## Kontakti sisutüüp
 - Enamik sisutüübi väljadest uuendatakse SAPi andmetega
