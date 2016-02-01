@@ -1,1 +1,1 @@
-Welcome to the vp wiki!
+Teemad leitakse "Pages" menüüs -->
