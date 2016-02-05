@@ -19,3 +19,6 @@ if ($_SERVER['SSL_CLIENT_S_DN_CN']
         || $_SERVER['HTTP_SSL_CLIENT_S_DN_CN']) {
 ```
 - Kui veebiserveri ees on SSL offloader vms, siis peab kindlaks tegema, et vajalikud header'id on sealt edastatud (et Drupalis toimiks koodiloogika)
+
+## Kasutaja seadistamine
+Isikukoodi tuleb sisestada: `user/{kasutaja id}/edit/digidoc` (nt user/1918/edit/digidoc)
